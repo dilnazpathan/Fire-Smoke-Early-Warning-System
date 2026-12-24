@@ -1,0 +1,27 @@
+BEFORE VS AFTER TEMPORAL FILTERING
+
+VIDEO: sample_test.mp4
+
+BEFORE FILTERING (RAW YOLO):
+Fire detections: 7
+Smoke detections: 3
+Total raw detections: 10
+
+AFTER FILTERING:
+Confirmed fire alerts: 0
+Confirmed smoke alerts: 1
+Total confirmed alerts: 1
+
+COMPARISON:
+Raw detections: 10
+Confirmed alerts: 1
+Reduction in detection events: 90%
+
+CONCLUSION:
+Temporal filtering reduced intermittent detections and
+generated one confirmed smoke alert.
+
+NOTE:
+This is a comparison of detection events, not a measured
+90% reduction in false alarms. Ground-truth labels and
+longer videos are needed for false-alarm evaluation.

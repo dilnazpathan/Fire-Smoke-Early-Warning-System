@@ -1,0 +1,30 @@
+PROJECT: Fire and Smoke Early Warning System
+
+MODEL: YOLO11n
+DATASET: D-Fire
+
+TEMPORAL FILTER:
+Persistence: 3 detections
+Window size: 5 processed frames
+
+VIDEO EVALUATION:
+
+Negative Candidate:
+Duration: 15 seconds
+Raw fire detections: 0
+Raw smoke detections: 0
+Confirmed alerts: 0
+Estimated false alarms/hour: 0 (provisional)
+
+Positive Candidate:
+Duration: 15 seconds
+Raw fire detections: 7
+Raw smoke detections: 3
+Confirmed fire alerts: 0
+Confirmed smoke alerts: 1
+First smoke alert: 13.5 seconds
+Detection delay: 13.5 seconds
+
+NOTE:
+Results are from preliminary video testing.
+False alarm estimate requires longer verified negative footage.
